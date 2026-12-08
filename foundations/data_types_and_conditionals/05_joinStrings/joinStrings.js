@@ -9,8 +9,17 @@
 
 // Add your code right below, good luck!
 
+firstName = "Carlos"
+lastName = "Stevenson"
+// concat joins two/or more strings
+// this allows for a space between both names
+fullName = firstName.concat(" ", lastName)
+thisYear = 1965
+birthYear = 1947
+age = 1965-1947
+greeting = `Hello! My name is ${fullName} and I am ${age} years old.`
 
-
+console.log(greeting)
 
 
 // Do not change this
